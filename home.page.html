@@ -1,0 +1,47 @@
+<ion-header>
+  <ion-toolbar color="dark">
+    <ion-title>Control Carrito</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div style="text-align:center; margin-top: 50px;">
+
+    <ion-button size="large" color="success" (click)="send('F')">
+      ⬆️
+    </ion-button>
+
+    <br><br>
+
+    <ion-grid>
+      <ion-row>
+        <ion-col>
+          <ion-button size="large" (click)="send('L')">
+            ⬅️
+          </ion-button>
+        </ion-col>
+
+        <ion-col>
+          <ion-button size="large" color="danger" (click)="send('S')">
+            ⏹️
+          </ion-button>
+        </ion-col>
+
+        <ion-col>
+          <ion-button size="large" (click)="send('R')">
+            ➡️
+          </ion-button>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+
+    <br>
+
+    <ion-button size="large" color="warning" (click)="send('B')">
+      ⬇️
+    </ion-button>
+
+  </div>
+
+</ion-content>
